@@ -7,3 +7,5 @@
 > https://datasharkie.com/how-to-import-sas-file-into-r/
 
 > https://www.datacamp.com/community/tutorials/r-data-import-tutorial
+
+> https://stackoverflow.com/questions/30006822/read-sas-sas7bdat-data-into-r
